@@ -1,0 +1,72 @@
+# REST API
+
+# Session
+```
+POST /session -- create a new session.
+    - POST-DATA: user with identification, hashed password or facebook token.
+    - RETURNS: {sessionid: [the session id]} -- this sessionid needs to be stored
+    by frontend and passed in every subsequent request.
+
+DELETE /session/?sessionid=sessionid -- deletes session.
+```
+# Users
+```javascript
+user_object = {
+    _id:
+    username: ,
+    email: ,
+}
+```
+```
+GET /users/?sessionid=sessionid
+    - get users
+    - RETURNS: {users: [user_object, user_object, ...]} -- Lists all users
+    array of user_object.
+
+GET /users/:id?sessionid=sessionid
+    - get user by given id
+    - RETURNS: {user: user_object} -- json object for user given by id.
+
+PUT /users/:id?sessionid=sessionid  
+    - update user by given id.
+    - PUT-DATA: {user: user_object} --  the user object to use for update.
+    - RETURNS: {success: true/false}.
+
+DELETE /users/:id?sessionid=sessionid
+    - delete user by given id.
+    - RETURNS: {success: true/false}.
+```
+## Tasks
+```javascript
+task_object = {
+    _id:
+    name: ,
+    codename: ,
+    points: ,
+    imageurl: , // points to /taskimages/[codename]
+}
+```
+```
+GET /tasks/?sessionid=sessionid
+    - Lists all tasks
+    - RETURNS: {tasks: [task_object, task_object, ...]}
+
+GET /tasks/:id?sessionid=sessionid
+    - get task json object for given by id.
+    - RETURNS: {task: task_object}
+
+PUT /tasks/:id?sessionid=sessionid
+    - update task json object.
+    - PUT-DATA: {task: task_object} --  the task object to use for update.
+    - RETURNS: {success: true/false}.
+
+DELETE /tasks/:id?sessionid=sessionid
+    - delete task by given id.
+    - RETURNS: {success: true/false}.
+```
+## Task Images
+```
+GET /taskimages/:codename
+    - returns image by given task codename
+    - RETURNS: image
+```

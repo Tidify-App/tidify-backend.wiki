@@ -104,6 +104,7 @@ GET /taskimages/:codename
   "latest_achievements": [
     {
       "title": "Dishwasher Pro",
+      "message": "user1 has logged Dishwashing five times!",
       "user": "user1",
       "timestamp": "2003-08-14 18:08:04",
       "image": "https://url.goes.here"

@@ -16,6 +16,14 @@ user_object = {
     username: ,
     email: ,
 }
+
+achievement_object = {
+    _id:
+    title: "Dishwasher Pro",
+    user_id: objectId,
+    timestamp: "2003-08-14 18:08:04",
+    image: "https://url.goes.here"
+}
 ```
 ```
 GET /users/?sessionid=sessionid
@@ -35,6 +43,11 @@ PUT /users/:id?sessionid=sessionid
 DELETE /users/:id?sessionid=sessionid
     - delete user by given id.
     - RETURNS: {success: true/false}.
+
+GET /users/:id/achievements?sessionid=sessionid
+    - get achievements by given user id
+    - RETURNS: {achievments: [achievement_object, achievement_object, ...]}
+
 ```
 ## Tasks
 ```javascript

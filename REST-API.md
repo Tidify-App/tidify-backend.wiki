@@ -70,3 +70,31 @@ GET /taskimages/:codename
     - returns image by given task codename
     - RETURNS: image
 ```
+
+# Score Board
+```
+// GET /scoreboard/:group
+
+// ------ //
+// 200 OK
+// Content-Type: application/json
+{
+  "group_name": "Le Residence",
+  "users": [
+    {
+      "name": "Firstname Lastname",
+      "username": "user1",
+      "current_score": 3250,
+      "image": "https://url.goes.here"
+    }
+  ],
+  "latest_achievements": [
+    {
+      "title": "Dishwasher Pro",
+      "user": "user1",
+      "timestamp": "2003-08-14 18:08:04",
+      "image": "https://url.goes.here"
+    }
+  ]
+}
+```

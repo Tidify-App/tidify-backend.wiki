@@ -129,7 +129,7 @@ POST /activities?sessionid=sessionid
 
 # Score Board
 ```
-// GET /scoreboard/:group
+// GET /scoreboard/:gameid
 
 // ------ //
 // 200 OK

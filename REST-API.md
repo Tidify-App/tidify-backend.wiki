@@ -89,6 +89,7 @@ GET /taskimages/:codename
 {
     game_object = {
         "users": [user_id, user_id, ...],
+        "group_name": "group name";
         "activities": [activity_object, activity_object, ...],
         "achievements": [achievement_object, achievement_object, ...]
     }

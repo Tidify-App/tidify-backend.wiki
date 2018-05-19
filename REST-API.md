@@ -147,7 +147,7 @@ When a new activity is created, a message about this is sent to clients over web
 ```
 # Score Board
 ```
-// GET /scoreboard/:gameid
+// GET /scoreboard/?sessionid=sessionid
 
 // ------ //
 // 200 OK

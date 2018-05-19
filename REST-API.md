@@ -166,7 +166,7 @@ When a new activity is created, a message about this is sent to clients over web
     {
       "title": "Dishwasher Pro",
       "message": "user1 has logged Dishwashing five times!",
-      "user": "user1",
+      "user": user_object1,
       "timestamp": "2003-08-14 18:08:04",
       "image": "https://url.goes.here"
     }

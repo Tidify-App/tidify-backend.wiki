@@ -116,11 +116,11 @@ GET /taskimages/:codename
 The following functions, get the current game from the users session id.
 
 ```
-GET /game/activities?sessionid=sessionid
+GET /activities?sessionid=sessionid
     - Lists all activities for the current game, current game is determined by user's session_id.
     - RETURNS: {activities: [activity_object, activity_object, ...]}
 
-POST /game/activities?sessionid=sessionid
+POST /activities?sessionid=sessionid
     - Make new activity the current game, current game is determined by user's session_id.
     - POST-DATA: {"activity": {"task": task_object}}
     - RETURNS: {success: true/false}.

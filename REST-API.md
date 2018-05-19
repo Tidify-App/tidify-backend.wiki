@@ -125,6 +125,26 @@ POST /activities?sessionid=sessionid
 
 ```
 
+## Websocket notices
+
+When a new activity is created, a message about this is sent to clients over websockets. The notice has the following format.
+```
+{
+  "event": "new_activity",
+  "data": {
+    "user": {
+      "_id": "5b001d93281071643d74867e",
+      "name": "Test User 1",
+      "username": "user1",
+      "email": "test1@example.com"
+    },
+    "task_codename": "testtask",
+    "points": 123
+  }
+}
+
+
+```
 # Score Board
 ```
 // GET /scoreboard/:gameid

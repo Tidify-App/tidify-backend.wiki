@@ -103,7 +103,8 @@ GET /taskimages/:codename
 {
     activity_object = {
         "user": {
-            "name": "test"
+            "name": "test",
+            "username", "username1",
             "user_id": objectId
         },
         "timestamp": "datetime",

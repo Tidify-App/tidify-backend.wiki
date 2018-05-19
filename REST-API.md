@@ -84,6 +84,49 @@ GET /taskimages/:codename
     - RETURNS: image
 ```
 
+## Game
+```
+{
+    game_object = {
+        "users": [user_id, user_id, ...],
+        "activities": [activity_object, activity_object, ...],
+        "achievements": [achievement_object, achievement_object, ...]
+    }
+}
+```
+
+## Activities
+
+
+```
+{
+    activity_object = {
+        "user": {
+            "name": "test"
+            "user_id": objectId
+        },
+        "timestamp": "datetime",
+        "task": task_object
+    }
+}
+
+ 
+```
+
+The following functions, get the current game from the users session id.
+
+```
+GET /game/activities?sessionid=sessionid
+    - Lists all activities for the current game, current game is determined by user's session_id.
+    - RETURNS: {activities: [activity_object, activity_object, ...]}
+
+POST /game/activities?sessionid=sessionid
+    - Make new activity the current game, current game is determined by user's session_id.
+    - POST-DATA: {"activity": {"task": task_object}}
+    - RETURNS: {success: true/false}.
+
+```
+
 # Score Board
 ```
 // GET /scoreboard/:group
